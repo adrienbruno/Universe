@@ -1,14 +1,14 @@
 # Universe — Physics & Cellular Automata on Jupyter
 
-Interactive Jupyter notebooks exploring **Newtonian Mechanics**, **General Relativity**, **Scale Relativity** (Laurent Nottale), **log-periodic scaling laws**, and **Cellular Automata** (Quantum Cellular Automata, Lenia, Conway's Game of Life, and dynamic fractal-graph automata).
+Interactive Jupyter notebooks exploring **Newtonian Mechanics**, **General Relativity**, **Scale Relativity** (Laurent Nottale), **black holes & holography**, **log-periodic scaling laws**, and **Cellular Automata** (Quantum Cellular Automata, Lenia, Conway's Game of Life, and dynamic fractal-graph automata).
 
 Every notebook is self-contained, rendered with embedded figures and animations directly viewable on GitHub, and designed to be read sequentially or explored independently.
 
 ---
 
-## 1. `ScaleRelativity/` — Gravity, Fractal Spacetime & Log-Periodic Crises
+## 1. `ScaleRelativity/` — Gravity, Fractal Spacetime, Crises & Black Holes
 
-A progressive 7-notebook series starting from a single concrete benchmark — **a $1\text{ kg}$ mass dropped from rest at height $y_0 = 1\text{ m}$ above Earth** — and expanding into the geometry of scale space and discrete scale invariance across time.
+A progressive 8-notebook series (plus companion exercises) starting from a single concrete benchmark — **a $1\text{ kg}$ mass dropped from rest at height $y_0 = 1\text{ m}$ above Earth** — and expanding into scale geometry, log-periodic crises, and holographic / fractal black holes.
 
 | # | Notebook | Focus & Key Results |
 |---|---|---|
@@ -19,6 +19,8 @@ A progressive 7-notebook series starting from a single concrete benchmark — **
 | **05** | [05_motion_relativity_vs_scale_relativity.ipynb](ScaleRelativity/05_motion_relativity_vs_scale_relativity.ipynb) | **Motion Relativity vs. Scale Relativity:** Structural parallel between Einstein's Special/General Relativity (adding time $t$ and speed limit $c$) and Nottale's Scale Relativity (adding resolution $\ln\varepsilon$ and invariant scale limits $\ell_P$ and $\mathbb{L}$). |
 | **06** | [06_general_scale_relativity.ipynb](ScaleRelativity/06_general_scale_relativity.ipynb) | **General Scale Relativity:** Curved scale-space, zoom acceleration, coupling between spacetime and scale geometry, and comparison with Kurt Gödel's rotating spacetime critique. |
 | **07** | [07_crisis.ipynb](ScaleRelativity/07_crisis.ipynb) | **Log-Periodic Crises Across Scales:** Discrete scale invariance $T_n = T_c + (T_0 - T_c)\,g^{-n}$ tested with Monte-Carlo Student-$t$ calibration across biological evolution, human ontogeny, Moore's Law / Dennard scaling, and socio-economic history toward the ~2080 horizon. |
+| **08** | [08_Space_time_black_hole.ipynb](ScaleRelativity/08_Space_time_black_hole.ipynb) | **Black Holes, Holography & Fractal Horizons:** Compares Classical GR, Bekenstein–Hawking / 't Hooft holography, Rovelli–Vidotto Planck stars, El Naschie transfinite tiling, Barrow fractal horizons, and Nottale's Special Scale Relativity across Planck mini black holes, galactic-center giants (Sgr A\*, M87\*, TON 618, Phoenix A), and the cosmic Dark Energy horizon ($\mathbb{L} = \Lambda^{-1/2}$), including log & linear internal density profiles and Planck pressure. |
+| **Ex 01** | [Exercice_01_fractal_generator.ipynb](ScaleRelativity/Exercice_01_fractal_generator.ipynb) | **Exercise 01 — Fractal Curve Generators via Complex Structural Constants:** Implements Nottale's complex-plane IFS generator $\Delta Z_j = r_j e^{i\theta_j}$ and Moran dimension $D_F$ for von Koch, Minkowski, Peano–Nottale ($D_F = 2$), asymmetric, and Cesàro curves, verifying scale divergence $\mathcal{L}(\varepsilon) \propto (1/\varepsilon)^{D_F - 1}$. |
 
 ---
 
@@ -72,5 +74,9 @@ jupyter lab
 - **Chaline, J., Nottale, L., & Grou, P.** (1999). L'arbre de la vie a-t-il une structure fractale ? *C. R. Acad. Sci. Paris – Series IIA*, 328(10), 717–726. (`doi:10.1016/S1251-8050(99)80182-7`)
 - **Cash, R., Chaline, J., Nottale, L., & Grou, P.** (2002). Développement humain et loi d'échelle. *C. R. Biologies*, 325(5), 585–590. (`doi:10.1016/S1631-0691(02)01469-5`)
 - **Sornette, D.** (1998). Discrete-scale invariance and complex dimensions. *Physics Reports*, 297(5), 239–270. (`doi:10.1016/S0370-1573(97)00076-8`)
+- **'t Hooft, G.** (1993). Dimensional reduction in quantum gravity. *arXiv:gr-qc/9310026*.
+- **El Naschie, M. S.** (2006). Fractal black holes and information. *Chaos, Solitons & Fractals*, 29(1), 23–35. (`doi:10.1016/j.chaos.2005.11.079`)
+- **Rovelli, C., & Vidotto, F.** (2014). Planck stars. *Int. J. Mod. Phys. D*, 23(12), 1442026. (`arXiv:1401.6562`)
+- **Barrow, J. D.** (2020). The area of a rough black hole. *Physics Letters B*, 808, 135643. (`doi:10.1016/j.physletb.2020.135643`)
 - **Feynman, R. P., & Hibbs, A. R.** (1965). *Quantum Mechanics and Path Integrals*. McGraw-Hill.
 - **Chan, B. W.-C.** (2019). Lenia: Biology of Artificial Life. *Complex Systems*, 28(3), 251–286. (`doi:10.25088/ComplexSystems.28.3.251`)
